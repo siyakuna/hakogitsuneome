@@ -207,9 +207,15 @@ function loop(t) {
         {text:'スーパーウルトラゴットアルティメットエクストラパーリナイツヨツヨハコギツネハッピーハロウィンメリークリスマスあけましておめでとーーーーーーーう！！！！！！！！！！！',by:'砂猫'},
         {text:'Level up!　Lv.22 → Lv.23',by:'Fujino.'},
     ];
+     function lod(){
     const randomItem = txt[Math.floor(Math.random() * txt.length)];
     document.getElementById('txt').textContent = randomItem.text;
     document.getElementById('by').textContent = randomItem.by;
+     };
+     lod()
+    document.addEventListener('click', () => {
+        lod()
+    })
   </script>
 
 </body>
